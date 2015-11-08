@@ -2,7 +2,7 @@
 
 Example:
 ```
-Aarons-MacBook-Air:SkyTap01 apailthorp$ python envDo.py -u SDET_candidate_b -t 84855c9603368e5f67b1b702686d5d10ff26f1f8 -c start
+$ python envDo.py -u SDET_candidate_b -t 84855c9603368e5f67b1b702686d5d10ff26f1f8 -c start
 6038960 - Environment for Aaron Pailthorp:
         23:21:04.422462   7513002     Ubuntu Desktop 13.04 64 bit                               running
         23:21:04.422488   7513004     Windows Server 2012 R2 Datacenter - Sysprepped            stopped
@@ -11,5 +11,5 @@ Aarons-MacBook-Air:SkyTap01 apailthorp$ python envDo.py -u SDET_candidate_b -t 8
 Attempting to set VM 7513004 to runstate: running
         23:21:05.856318   7513004     Windows Server 2012 R2 Datacenter - Sysprepped            stopped
 Status 423: {u'error': u'The operation could not be completed because the resource was busy. Try again in a few moments.'}
-Aarons-MacBook-Air:SkyTap01 apailthorp$ 
+$ 
 ```
