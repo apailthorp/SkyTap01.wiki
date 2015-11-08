@@ -2,6 +2,7 @@ Test Scenarios
 
 * [[Usage message when script called without parameters]]
 * [[Required parameters not provided]]
+* [[Invalid user and token gets meaningful error message]]
 * [[Valid user and token gets environment(s) listing]]
 * [[Command to start all stopped VMs]]
 * [[Command to stop all running VMs]]
