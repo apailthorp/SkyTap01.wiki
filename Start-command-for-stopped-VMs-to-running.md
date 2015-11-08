@@ -1,3 +1,6 @@
+##### Verify command to start VMs
+
+The command will first try a multiselect request to the /configurations/{id}.json end point. If (when for the test environment) any failures occur in starting VMs, the unsuccessful VMs will be singly submitted using the /vms/{id}.json end point, and errors reported if they are detected.
 Example:
 ```
 $ python envDo.py -u SDET_candidate_b -t 84855c9603368e5f67b1b702686d5d10ff26f1f8 -c start
