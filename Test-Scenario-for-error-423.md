@@ -1,6 +1,6 @@
-
-
-Example:
+##### Unexpected error when resource becomes busy after polling, but before attempt to change runstate
+User 1 starts changes, but before the VM goes to busy, user 2 tries to make changes. User 2 gets 423 error when PUT is executed while VM is in runstate busy.
+Example for user 2:
 ```
 $ python envDo.py -u SDET_candidate_b -t 84855c9603368e5f67b1b702686d5d10ff26f1f8 -c start
 6038960 - Environment for Aaron Pailthorp:
