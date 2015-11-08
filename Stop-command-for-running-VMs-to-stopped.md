@@ -1,5 +1,5 @@
 ##### Verify command to stop VMs
-The command will first try a multiselect request to the /configurations/{id}.json end point. If any failures occur in starting VMs, the unsuccessful VMs will be singly submitted using the /vms/{id}.json end point, and errors reported if they are detected.
+The command will first try a multiselect request to the /configurations/{id}.json end point. If any failures occur in stopping VMs, the unsuccessful VMs will be singly submitted using the /vms/{id}.json end point, and errors reported if they are detected.
 
 Example:
 ```
