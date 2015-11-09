@@ -39,7 +39,7 @@ $
 ```
 
 * The script is easy to use, although chatty and aggressive.
-* By default, it will operate on all environments for a user. You can pass in a list of one or more specific environments. 
+* By default, it will operate on all environments for a user. You can pass in a list of one or more specific environments. Be careful, data loss can occur.
 * It should have better logging than print to the console, but that is what it uses now. The next version should use a logging module.
 * It will actually operate on multiple environments if you have them. You can also limit it to a list of environments. It will try runstate change operations first on a list of VMs, including just one VM, using the /configurationsn/{id}.json end point. 
 * If that fails, the script will try again one VM id at a time using the /vms/{id}.json end point. 
