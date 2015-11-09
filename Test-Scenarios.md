@@ -11,7 +11,7 @@ Test Scenarios
 * [[Halt command for suspended or running VMs to stopped]]
 * [[ResumeAll command to resume or start all suspended or stopped VMs]]
 * [[Restart command to restart all running VMs]]
-* [[Error 423 from attempt to change while busy]]
 * [[Error 422 from other activity]]
+* [[Error 423 from attempt to change while busy]]
 * [[Environment is powered off]]
 * [[Credentials change during operations]]
