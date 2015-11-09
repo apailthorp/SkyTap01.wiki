@@ -13,3 +13,5 @@ Test Scenarios
 * [[Restart command to restart all running VMs]]
 * [[Error 423 from attempt to change while busy]]
 * [[Error 422 from other activity]]
+* [[Environment is powered off]]
+* [[Credentials change during operations]]
