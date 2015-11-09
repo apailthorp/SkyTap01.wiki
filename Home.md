@@ -2,6 +2,8 @@ Welcome to the SkyTap01 doEnv.py python script wiki!
 
 The doEnv.py script codes some example REST calls to operate on VMs in a SkyTap environment.
 
+[[Test Scenarios]]
+
 This is the help for the script:
 ```
 $ python envDo.py -h
@@ -36,6 +38,8 @@ flag arguments:
 $
 ```
 
-The script is easy to use, although chatty and aggressive. Probably it should have better logging than print to the console. It will actually operate on multiple environments if you have them. You can also limit it to a list of environments. It will try operations on a list of VMs, including just one VM, using the /configurationsn/{id}.json end point, and if that fails, try again one VM id at a time using the /vms/{id}.json end point. That can take a while, and is something else that could be reworked on the script. It is by no means an appropriate code approach for a script to do a whole lot more than just VM operators. A more complex interface would be needed for much more.
-
-[[Test Scenarios]]
+* The script is easy to use, although chatty and aggressive. 
+* It should have better logging than print to the console, but that is what it uses now. The next version should use a logging module.
+* It will actually operate on multiple environments if you have them. You can also limit it to a list of environments. It will try runstate change operations first on a list of VMs, including just one VM, using the /configurationsn/{id}.json end point. 
+* If that fails, the script will try again one VM id at a time using the /vms/{id}.json end point. 
+* That can take a while, and is something else that could be reworked on the script. 
