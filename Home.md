@@ -15,7 +15,7 @@ usage: envDo.py [-h] -u [USERNAME] -t [TOKEN] [-e [ENVS [ENVS ...]]]
         python envDo.py -u myUserName -t myAPISecurityToken
     Check the My Account tab to find a current API Security Token value.
     Commands are executed first multi, then per VM for any failures:
-        list - show all VMs
+        list - show all VMs (default command)
         start - start to running any stopped VMs
         suspend - suspend to suspended any running VMs
         resume - resume to running any suspended VMs
