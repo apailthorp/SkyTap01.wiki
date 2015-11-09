@@ -1,5 +1,5 @@
 ### Not working at this time
-Making the REST UT request to set the runstate of the VM to restarted gets a 200 response and does not generate a "Invalid value for runstate" response, but nothing seems to happen after that.
+Making the REST PUT request to set the runstate of the VM to restarted gets a 200 response and does not generate a 422 "Invalid value for runstate" response, but nothing seems to happen after that.
 
 Example:
 ```
