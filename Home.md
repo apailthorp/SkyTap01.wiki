@@ -22,7 +22,6 @@ usage: envDo.py [-h] -u [USERNAME] -t [TOKEN] [-e [ENVS [ENVS ...]]]
         stop - stop to stopped any running VMs
         halt - halt to stopped any running or suspended VMs
         resumeall - resume or start to running any stopped or suspended VMs
-        restart - (BETA, single running only) restart to running any running VMs (not working)
     
 
 flag arguments:
