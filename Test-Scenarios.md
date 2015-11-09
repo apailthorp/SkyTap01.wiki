@@ -11,6 +11,8 @@ Test Scenarios
 * [[Halt command for suspended or running VMs to stopped]]
 * [[ResumeAll command to resume or start all suspended or stopped VMs]]
 * [[Restart command to restart all running VMs]]
+* [[Command with list of valid Environment IDs]]
+* [[Command with list of Environment IDs one or more invalid]]
 * [[Error 422 from other activity]]
 * [[Error 423 from attempt to change while busy]]
 * [[Environment is powered off]]
