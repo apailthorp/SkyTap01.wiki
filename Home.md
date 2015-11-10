@@ -33,7 +33,7 @@ flag arguments:
   -e [ENVS [ENVS ...]], --environment [ENVS [ENVS ...]]
                         The environment ID(s) to operate against
   -c [COMMAND], --command [COMMAND]
-                        Commands are: halt, list, restart, resume, resumeall, start, stop, suspend
+                        Commands are: halt, list, resume, resumeall, start, stop, suspend
 $
 ```
 
